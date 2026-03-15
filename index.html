@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Load external libraries -->
+    <script src="lib/p5.min.js"></script>
+    <script src="lib/p5.dom.js"></script>
+    <script src="sketch.js"></script>
+    <script src="toolbox.js"></script>
+    <script src="colourPalette.js"></script>
+    <script src="helperFunctions.js"></script>
+    <script src="freehandTool.js"></script>
+    <script src="lineToTool.js"></script>
+    <script src="mirrorDrawTool.js"></script>
+    <script src="sprayCanTool.js"></script>
+    <script src="rectangleTool.js"></script>
+    <script src="circleTool.js"></script>
+    <script src="editableShapeTool.js"></script>
+    <script src="eraser.js"></script>
+    <script src="cylinder.js"></script>
+    <script src="rect_prism.js"></script>
+    <script src="image.js"></script>
+    <script src="TextTool.js"></script>
+    <script src="brushes.js"></script>
+
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    <!-- Main wrapper for the page content -->
+    <div class="wrapper">
+
+      <!-- Header section with buttons -->
+      <div class="box header">
+        <div class="box" id="sidebar"></div>
+        
+        <div class="box header" id="button-container">
+          <!-- Control buttons -->
+          <button id="undoButton">Undo</button>
+          <button id="redoButton">Redo</button>
+          <button id="clearButton">Clear</button>
+          <button id="saveImageButton">Save Image</button>
+          <button id="editButton">Edit Shape</button>
+          <button id="finishButton">Finish Shape</button>
+        </div>
+      </div>
+
+      <!-- Content and additional sections -->
+      <div id="content"></div>
+      <div class="box colourPalette"></div>
+      <div class="box options"></div>
+
+    </div>
+  </body>
+</html>

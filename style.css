@@ -1,0 +1,116 @@
+html, body {
+	margin: 0px;
+	height: 100%;
+	overflow: hidden; /* Prevent scrolling */
+  }
+  
+  #sidebar {
+
+	display: flex; 
+    flex-wrap: nowrap;  
+    overflow-x: auto; 
+  }
+  
+  #content {
+	grid-area: content;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+  }
+  
+  #content::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 85%;
+	height: 90%;
+	border: 2px solid black;
+	box-sizing: border-box;
+	z-index: 0;
+  }
+  
+  .header {
+	grid-area: header;
+	font-family: Helvetica, sans-serif
+  }
+  
+  .footer{
+	grid-area: footer;
+  }
+  
+  .sideBarItem{
+	max-height: 25px;
+	max-width: 25px;
+	padding:5px;
+	margin-top: 0;
+	padding-top: 0;
+	
+
+  }
+  
+  .sideBarItem img{
+	max-height: 25px;
+	max-width:25pxpx;
+	margin-top: 0;
+	
+  }
+  
+  .colourPalette{
+	grid-area: colourP;
+  }
+  
+  .options{
+	grid-area: options;
+	padding: 5px;
+  }
+  
+  .colourSwatches{
+	box-sizing: border-box;
+	width: 28px;
+	height: 28px;
+	max-height: 40px;
+	max-width: 40px;
+	margin: 5px;
+  }
+  
+  .wrapper {
+	display: grid;
+	height: 100%;
+	grid-template-columns: 70px 230px minmax(500px, 1fr);
+	grid-template-rows: 35px minmax(500px, 1fr) 160px;
+	grid-template-areas: "header header header"
+						 "sidebar content content"
+						 "colourP colourP options";
+	background-color: #fff;
+	color: #b70707;
+  }
+  
+  .box {
+	background-color: #444;
+	color: #fff;
+	font-size: 150%;
+  }
+  
+  .header {
+	background-color: #999;
+  }
+  
+  #button-container {
+	z-index: 1;
+	position: absolute;
+	top: 0;
+	right: 0;
+	background-color: rgba(0, 0, 0, 0);
+	padding: 0;
+	margin-top: 1em;
+	border: 3px green solid;
+	border-bottom: 0px;
+  }
+  
+  #button-container button {
+	display: block;
+	margin-bottom: 10px;
+  }
